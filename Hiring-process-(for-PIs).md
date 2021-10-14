@@ -8,9 +8,9 @@ department in the administration is the [Sección de Contratación
 PI](https://www.uam.es/uam/vicegerencia-recursos-humanos-organizacion/seccion-contratacion-pi)
 (PI = Personal Investigador).
 
-1. Fill out the "SOLICITUD DE CONTRATACIÓN LABORAL CON CARGO A PROYECTOS DE
-   INVESTIGACIÓN" (it is attached below). Some notes about the contents:
-   - You have to know the (clave) "Orgánica" of your project, which is an
+1. Fill out the [SOLICITUD DE CONTRATACIÓN LABORAL CON CARGO A PROYECTOS DE
+   INVESTIGACIÓN](https://github.com/jfeist/UAM_READMEs/blob/main/UAM_COMPROBACI%C3%93NELEGIBILIDAD.pdf). Some notes about the contents:
+   - You have to know the "(Clave) Orgánica" of your project, which is an
      internal number at UAM, e.g. of the form 10.01.05.0096. If you don't know
      it, you should be able to check it on https://plataformadeinvestigacion.uam.es
      (which also contains other details about your projects, such as the
