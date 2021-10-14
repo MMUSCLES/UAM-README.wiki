@@ -7,7 +7,7 @@ someone at UAM with funding from a project.
    INVESTIGACIÓN" (it is attached below). Some notes about the contents:
    - You have to know the (clave) "Orgánica" of your project, which is an
      internal number at UAM, e.g. of the form 10.01.05.0096. If you don't know
-     it, you should be able to check it on plataformadeinvestigacion.uam.es
+     it, you should be able to check it on https://plataformadeinvestigacion.uam.es
      (which also contains other details about your projects, such as the
      expenses already covered by it etc).  
    - You have to include two other people as members of the "tribunal" that will
