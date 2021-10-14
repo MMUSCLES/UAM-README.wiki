@@ -1,0 +1,49 @@
+# Services @ UAM
+
+This page contains some hopefully useful tips about services offered at UAM.
+
+- **UAM account:** After signing the contract, you should soon get an account at
+  UAM (@uam.es). If you are a PhD student and have signed up at the doctoral
+  school ([escuela de
+  doctorado](https://www.uam.es/EscuelaDoctorado/Home.htm?language=en_GB)), you
+  will also get an e-mail account @estudiante.uam.es, but it probably makes
+  sense to use only the @uam.es account for everything.
+
+  This account gives access to all of the things listed below, so make sure you
+  have it. The UAM account is automatically also a Microsoft account and gives
+  access to several MS services, so when you are asked to login with MS, just
+  use the UAM account.
+
+- **UAM e-mail** can be accessed either through https://webmail.uam.es, or through
+  IMAP/SMTP.
+
+- **Software:** You can download a range of software from
+  https://software.uam.es. These include standard desktop software (Windows, MS
+  Office, etc), as well as things like MATLAB, Spartan (a quantum chemistry
+  program), etc...
+
+- **Cloud storage:** With the MS account also comes 1TB of space within OneDrive
+  (the cloud storage solution of Microsoft), it can be useful to download the
+  desktop client to synchronize files (currently only available on Windows and
+  macOS). There are also mobile clients (iOS and Android).
+
+- **Collaboration software:** It also includes a Microsoft Teams subscription,
+  which many groups use for meetings etc. Teams includes a "Files" tab in each
+  channel, if you click on the "Sync" menu item in that tab, you can synchronize
+  the files in that channel to your local hard drive with the OneDrive client.
+  Unfortunately, this has to be done for each channel separately.
+  - A useful feature: For MS Office (Word etc) documents stored within OneDrive
+    (or Teams), several people can edit the same document simultaneously, with
+    changes synchronized on the fly (you see the cursor of the other users as
+    well).
+
+- **Virtual PC:** UAM offers [virtual PCs](https://pc-virtual.uam.es/) running
+  on UAM servers. This can be useful to, e.g., use Windows software if you are
+  using Linux or macOS on your own computer. For example, you can check that a
+  PowerPoint presentation prepared on macOS is displayed correctly in PowerPoint
+  on Windows. Within the virtual PC, you automatically have access to your
+  OneDrive files, so putting them there allows you to avoid having to
+  upload/download files manually. Note that you can install software, but this
+  will disappear as soon as you close the PC.
+
+
