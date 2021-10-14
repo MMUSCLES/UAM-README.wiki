@@ -1,7 +1,12 @@
 # How to announce a position and hire a PhD student / postdoc at UAM
 
 Here a short overview of the process you should follow if you want to hire
-someone at UAM with funding from a project.
+someone at UAM with funding from a project. You can also take a look at [the
+official instructions](https://www.uam.es/BOUAM/documento/1446790500745/III.1._Instrucci%C3%B3n_conjunta_Vicerrectorado_Investigaci%C3%B3n_y_Gerencia_Selecci%C3%B3n_y_Contrataci%C3%B3n_PI%20.pdf?blobheader=application/pdf)
+as published in the BOUAM (official bulletin of the UAM). The responsible
+department in the administration is the [Sección de Contratación
+PI](https://www.uam.es/uam/vicegerencia-recursos-humanos-organizacion/seccion-contratacion-pi)
+(PI = Personal Investigador).
 
 1. Fill out the "SOLICITUD DE CONTRATACIÓN LABORAL CON CARGO A PROYECTOS DE
    INVESTIGACIÓN" (it is attached below). Some notes about the contents:
