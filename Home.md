@@ -1,1 +1,1 @@
-This wiki collects relevant information for new PhD students/postdocs/group leaders at the Universidad Autónoma de Madrid. The available pages are listed in the sidebar.
+This wiki collects relevant information for new PhD students/postdocs/group leaders at the Universidad Autónoma de Madrid. The available pages are listed in the sidebar. Note that this is not an official resource of UAM, but just information collected over time by members of our group (https://mmuscles.eu).
