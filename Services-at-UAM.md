@@ -48,4 +48,6 @@ This page contains some hopefully useful tips about services offered at UAM.
   upload/download files manually. Note that you can install software, but this
   will disappear as soon as you close the PC.
 
-
+- **Mailing lists:** There are many mailing lists at UAM, some open and some 
+  closed to specific groups. You can search for and subscribe to them at
+  https://listas-correo.uam.es/sympa.
