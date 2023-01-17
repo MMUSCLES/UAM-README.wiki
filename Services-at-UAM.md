@@ -51,4 +51,6 @@ This page contains some hopefully useful tips about services offered at UAM.
   closed to specific groups. You can search for and subscribe to them at
   https://listas-correo.uam.es/sympa.
 
-- **Telephone messages**: If you have a personal telephone, you can access the voice mailbox through https://mensajeria.uam.es/.
+- **Telephone**: If you have a personal telephone, you can access the voice
+  mailbox through https://mensajeria.uam.es/ (and also change the pin code for
+  accessing it from the phone directly).
