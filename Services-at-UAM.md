@@ -50,3 +50,5 @@ This page contains some hopefully useful tips about services offered at UAM.
 - **Mailing lists:** There are many mailing lists at UAM, some open and some 
   closed to specific groups. You can search for and subscribe to them at
   https://listas-correo.uam.es/sympa.
+
+- **Telephone messages**: If you have a personal telephone, you can access the voice mailbox through https://mensajeria.uam.es/.
