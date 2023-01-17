@@ -19,7 +19,7 @@ This page contains some hopefully useful tips about services offered at UAM.
 - **VPN:** To connect to the VPN of UAM, go to https://vpn.uam.es and follow the instructions.
 
 - **Software:** You can download a range of software from
-  https://software.uam.es. These include standard desktop software (Windows, MS
+  http://software.uam.es. These include standard desktop software (Windows, MS
   Office, etc), as well as things like MATLAB, Spartan (a quantum chemistry
   program), etc...
 
