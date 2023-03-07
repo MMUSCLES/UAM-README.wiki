@@ -54,3 +54,6 @@ This page contains some hopefully useful tips about services offered at UAM.
 - **Telephone**: If you have a personal telephone, you can access the voice
   mailbox through https://mensajeria.uam.es/ (and also change the pin code for
   accessing it from the phone directly).
+
+- **Phonebook**: If you need to find the email address or phone number of 
+  someone at UAM, you can search for them at https://autoservicio.uam.es/paginas-blancas.
