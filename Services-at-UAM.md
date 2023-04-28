@@ -14,9 +14,9 @@ This page contains some hopefully useful tips about services offered at UAM.
   access to several MS services, so when you are asked to login with MS, just
   use the UAM account.
 
-- **UAM e-mail** uses MS Outlook and can be accessed either through https://correoweb.uam.es, or through email clients with MS exchange support or IMAP/SMTP with oauth2 authentication.
+- **UAM e-mail** uses MS Outlook and can be accessed either through https://correoweb.uam.es, or through email clients with MS exchange support or IMAP/SMTP with oauth2 authentication. Of course, the "standard" client is MS Outlook itself (which also integrates with the MS Calendar in Teams etc).
 
-- **VPN:** To connect to the VPN of UAM, go to https://vpn.uam.es and follow the instructions.
+- **VPN:** There are two options for VPN: The "general" one of UAM (go to https://vpn.uam.es and follow the instructions), and a department-internal one (contact stefan.bilan@uam.es for that).
 
 - **Software:** You can download a range of software from
   http://software.uam.es. These include standard desktop software (Windows, MS
