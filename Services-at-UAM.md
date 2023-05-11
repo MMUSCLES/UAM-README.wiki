@@ -58,4 +58,4 @@ This page contains some hopefully useful tips about services offered at UAM.
 - **Phonebook**: If you need to find the email address or phone number of 
   someone at UAM, you can search for them at https://autoservicio.uam.es/paginas-blancas.
 
-- **Portal del empleado**: The "employee portal" at https://portalempleado.uam.es/ allows get PDFs with the details of your salary payments etc.
+- **Portal del empleado**: The "employee portal" at https://portalempleado.uam.es/ allows to download PDFs with the details of your salary payments etc.
