@@ -47,9 +47,23 @@ This page contains some hopefully useful tips about services offered at UAM.
   upload/download files manually. Note that you can install software, but this
   will disappear as soon as you close the PC.
 
-- **Mailing lists:** There are many mailing lists at UAM, some open and some 
+- **Mailing lists:** There are many mailing lists at UAM, some open and some
   closed to specific groups. You can search for and subscribe to them at
-  https://listas-correo.uam.es/sympa.
+  https://listas-correo.uam.es/sympa. Some useful/recommended ones for our group
+  (in alphabetic order) are:
+  - agenda-semanal-uam-l: weekly agenda of events at UAM
+  - ciencias-l: general list for the faculty of sciences
+  - ifimac-members-l / postdoc-ifimac-l / predoc-ifimac-l: for permanent/postdoc/PhD student members of IFIMAC
+  - informal-seminars-ftmc-l: informal seminars at FTMC
+  - pdi-ciencias-l: academic personnel of the faculty of sciences
+  - pdi-l: academic personnel of UAM
+  - pdi-np-ciencias-l: non-permanent academic personnel of of the faculty of sciences
+  - seminarios-ciencias-l: seminars at the faculty of sciences
+  - seminarios-ifimac-icmm-l: IFIMAC/ICMM seminar series
+  - users-uam-l: email users of UAM
+
+  Note that most of these groups are just to receive information and are not
+  discussion forums, so the volume of mails is not too high.
 
 - **Telephone**: If you have a personal telephone, you can access the voice
   mailbox through https://mensajeria.uam.es/ (and also change the pin code for
