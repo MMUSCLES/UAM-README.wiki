@@ -96,12 +96,12 @@ receipt for taxes that you can pay at any bank. The appointment can take a while
 to get, but you should be able to do most of the steps without your card.
 HOWEVER, even without completing this step you will be able to request all the other documents.  
 **UPDATE-COVID19**: the appointment at the Extranjeria may take even more time to get.
-Connect at the page: https://sede.administracionespublicas.gob.es/pagina/index/directorio/icpplus
+You have to get an appointment [online at this page](https://sede.administracionespublicas.gob.es/pagina/index/directorio/icpplus).
 If there are appointments available, the system will ask to select the office and the date.
 To finalize your reservation you need a Spanish Mobile Number.
 It is common not being able to obtain it the first time and the systems are overwhelmed due to COVID-19.
 Keep trying every few hours to obtain it.
-You need to finalize your NIE as soon as possible, although you can do it only wonce you possess all the required documentation.
+You need to finalize your NIE as soon as possible, although you can do it only once you possess all the required documentation.
 
 ### E.U. resident
 
@@ -134,7 +134,7 @@ You can sign it with your passport.
   **UPDATE-COVID19**: the appointment at the Extranjeria may take even more time
   to get.  
   Here are the steps: to follow:
-   - Connect at the page: https://sede.administracionespublicas.gob.es/pagina/index/directorio/icpplus  
+   - Go to [this webpage](https://sede.administracionespublicas.gob.es/pagina/index/directorio/icpplus)
    - "Acceder al Procedimiento"  
    - Select "Madrid" in the drop-down menu  
    - Select "Policia - CERTIFICADO DE REGISTRO DE CIUDADANO DE LA UE"  
