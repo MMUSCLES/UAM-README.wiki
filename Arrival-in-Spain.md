@@ -201,7 +201,7 @@ Same thing for Social Security. If you follow the instructions above, this step 
 
 - **Social security**: Go to the nearest health center (it should be the one you are affiliated with, now that you have a permanent address),
 bring along your social security number and a certificate given to you by the university once the contract has been signed.
-You will get your social security card and be effectively covered. If you brought your family with you, this is when they will enter the system.
+You will get your social security card and be effectively covered. If you brought your family with you, this is when they will enter the system. See the page on the [[Health system]] in Spain for more details on how this works.
 
 - **UAM account**: To get official access to the university services, within a few days of your contract you should get a UAM account,
 that comes with a mail address and intranet access. With it you will be able to ask for a permanent IP address at the servicio de atencion al usuario,
