@@ -2,6 +2,8 @@
 
 This page contains some hopefully useful tips about services offered at UAM.
 
+- **Calendar**: The ["academic calendar"](https://www.uam.es/uam/en/estudios/grado/matricula/calendario) also contains information about what days are holidays at UAM. Note that each faculty also has their own holiday, listed on the right, but not highlighted in the calendar itself.
+
 - **UAM account:** After signing the contract, you should soon get an account at
   UAM (@uam.es). If you are a PhD student and have signed up at the doctoral
   school ([escuela de
