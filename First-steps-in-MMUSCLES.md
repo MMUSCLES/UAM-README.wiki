@@ -1,6 +1,6 @@
 Checklist for new group members after arriving at UAM:
 
-* Register at IFIMAC through the relevant form:
+* Ask for access to the IFIMAC Intranet (email to cau.ifimac@uam.es, details at https://www.ifimac.uam.es/intranet/), and once you have access, register at IFIMAC through the relevant form:
   * Predoc: https://dauam.sharepoint.com/sites/INTRANETIFIMAC/SitePages/Predoc-Poll.aspx
   * Postdoc: https://dauam.sharepoint.com/sites/INTRANETIFIMAC/SitePages/Postdoc-Poll.aspx
 * Register in the department through https://dauam.sharepoint.com/sites/INTRANETIFIMAC/SitePages/TCMP-Web-Profile-Form.aspx (group is "Nanophotonics")
